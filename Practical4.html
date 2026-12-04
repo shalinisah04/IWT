@@ -1,0 +1,72 @@
+<!--  
+5	Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+-->
+
+
+<!--
+Practical 5
+Experiment: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event</title>
+</head>
+<body>
+
+    <header>
+        <h1>Annual College Fest 2026</h1>
+        <p>Welcome to the biggest celebration of our college!</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#gallery">Gallery</a> |
+        <a href="#audio">Audio</a> |
+        <a href="#video">Video</a>
+    </nav>
+
+    <hr>
+
+    <section id="about">
+        <h2>About the Event</h2>
+        <p>Our college is organizing an annual fest with music,
+        dance, cultural activities and exciting competitions.</p>
+        <p><strong>Date:</strong> 20 December 2026</p>
+        <p><strong>Venue:</strong> College Auditorium</p>
+    </section>
+
+    <section id="gallery">
+        <h2>Event Gallery</h2>
+        <img src="https://picsum.photos/400/200"
+             alt="College event image" width="400">
+    </section>
+
+    <section id="audio">
+        <h2>Event Music</h2>
+        <audio controls>
+            <source src="https://www.w3schools.com/html/horse.mp3"
+                    type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+
+    <section id="video">
+        <h2>Event Video</h2>
+        <video width="400" controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <footer>
+        <p>Copyright © 2026 Annual College Fest</p>
+        <p>Thank you for visiting!</p>
+    </footer>
+
+</body>
+</html>
