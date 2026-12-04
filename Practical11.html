@@ -1,0 +1,108 @@
+<!-- 
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 20px;
+            color: #333;
+        }
+
+        /* Element Selector */
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            border: 2px solid gray;
+            border-radius: 10px;
+            width: 60%;
+            margin: auto;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: purple;
+            font-size: 24px;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* Specificity Example */
+        p {
+            color: green;
+        }
+
+        .highlight {
+            color: red;
+        }
+
+        #special {
+            color: darkblue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="profile">
+
+        <h2 id="student-name">Student Information</h2>
+
+        <p>Name: Student Name</p>
+
+        <p>Course: Computer Science Engineering</p>
+
+        <p>Semester: First Semester</p>
+
+        <p class="highlight">
+            I am interested in programming and web development.
+        </p>
+
+        <p id="special" class="highlight">
+            This paragraph demonstrates CSS specificity.
+        </p>
+
+        <h3>Student Details</h3>
+
+        <label for="name">Enter Your Name:</label>
+        <input type="text" id="name" placeholder="Your Name">
+
+        <br><br>
+
+        <button type="button">Submit</button>
+
+    </div>
+
+</body>
+</html>
