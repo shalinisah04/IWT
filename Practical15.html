@@ -1,0 +1,132 @@
+<!--  
+16	Develop any webpage with pseudo-classes and pseudo-elements. Use pseudoelements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: #6a0dad;
+            font-weight: bold;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        button {
+            background-color: #6a0dad;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #333;
+        }
+
+        input:focus {
+            outline: 2px solid #6a0dad;
+            background-color: #f3eaff;
+        }
+
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        li:last-child {
+            color: red;
+        }
+
+        .note::before {
+            content: "Note: ";
+            font-weight: bold;
+            color: #6a0dad;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>CSS Pseudo Selectors</h1>
+
+        <p>
+            CSS pseudo-classes are used to define the special state
+            of an element. Pseudo-elements are used to style specific
+            parts of an element.
+        </p>
+
+        <h2>Useful Links</h2>
+        <a href="https://www.google.com">Visit Google</a>
+
+        <h2>Student Details</h2>
+        <ul>
+            <li>Shalini</li>
+            <li>Rahul</li>
+            <li>Aman</li>
+        </ul>
+
+        <h2>Enter Your Name</h2>
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Submit</button>
+
+        <p class="note">
+            Hover over the link and button to see the effects.
+        </p>
+
+    </div>
+
+</body>
+</html>
