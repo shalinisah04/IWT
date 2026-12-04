@@ -1,0 +1,90 @@
+<!--  Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+-->
+
+
+<!--
+Practical 7
+Experiment: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email and other appropriate attributes.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name"
+               required minlength="3" maxlength="30">
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"
+               minlength="6" maxlength="15" required>
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age"
+               min="16" max="30" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender"
+               value="Male" required>
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender"
+               value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender"
+               value="Other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <label for="course">Select Course:</label>
+        <select id="course" name="course" required>
+            <option value="">Select Course</option>
+            <option value="CSE">Computer Science</option>
+            <option value="IT">Information Technology</option>
+            <option value="AI">Artificial Intelligence</option>
+        </select>
+
+        <br><br>
+
+        <label for="address">Address:</label>
+        <br>
+        <textarea id="address" name="address"
+                  minlength="10" maxlength="100"
+                  required></textarea>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
