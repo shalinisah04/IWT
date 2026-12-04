@@ -1,0 +1,127 @@
+<!--
+17	Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation Effects</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: rotate(3deg);
+        }
+
+        button {
+            background-color: #6a0dad;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        button:hover {
+            background-color: #333;
+            transform: scale(1.1);
+        }
+
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            margin: 40px auto;
+            border-radius: 10px;
+            animation: moveBox 3s infinite alternate;
+        }
+
+        @keyframes moveBox {
+            from {
+                transform: translateX(-80px);
+            }
+            to {
+                transform: translateX(80px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transform, Transition and Animation</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=1" alt="Nature">
+            <h2>Nature</h2>
+            <p>Explore the beauty of nature.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=2" alt="Technology">
+            <h2>Technology</h2>
+            <p>Discover modern technology.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=3" alt="Travel">
+            <h2>Travel</h2>
+            <p>Discover beautiful destinations.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <h2>Keyframe Animation</h2>
+    <div class="animated-box"></div>
+
+</body>
+</html>
