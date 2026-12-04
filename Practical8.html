@@ -1,0 +1,147 @@
+<!-- 
+	Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #273c75;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #192a56;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #273c75;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        input, textarea {
+            padding: 10px;
+            width: 90%;
+            margin: 8px 0;
+        }
+
+        footer {
+            background-color: #192a56;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to the Student Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#courses">Courses</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Dashboard</h2>
+            <p>Welcome to your college student portal.</p>
+            <button type="button">View Details</button>
+        </section>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <p>Name: Student Name</p>
+            <p>Course: Computer Science Engineering</p>
+            <p>Semester: First Semester</p>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Structured Programming Concepts</li>
+                <li>Introduction to Web Technologies</li>
+                <li>Linear Algebra</li>
+                <li>Fundamentals of Computer Science</li>
+            </ul>
+        </section>
+
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+
+            <form onsubmit="showMessage(event)">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" required>
+
+                <br>
+
+                <label for="message">Your Feedback:</label><br>
+                <textarea id="message" rows="4" required></textarea>
+
+                <br>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+
+            <p id="result"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright © 2026 College Student Portal</p>
+    </footer>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+            document.getElementById("result").textContent =
+                "Thank you! Your feedback has been submitted successfully.";
+        }
+    </script>
+
+</body>
+</html>
