@@ -1,0 +1,105 @@
+<!-- 
+13	Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Layout</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #273c75;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            height: 320px;
+            border: 2px solid #273c75;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #273c75;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #273c75;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Laptop</h2>
+            <p>High-performance laptop for students and professionals.</p>
+            <p class="price">₹45,000</p>
+            <button type="button">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Headphones</h2>
+            <p>Comfortable headphones with excellent sound quality.</p>
+            <p class="price">₹2,000</p>
+            <button type="button">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Smart Watch</h2>
+            <p>Modern smartwatch with useful everyday features.</p>
+            <p class="price">₹3,500</p>
+            <button type="button">Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
