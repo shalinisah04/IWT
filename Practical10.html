@@ -1,0 +1,81 @@
+<!-- 
+11	Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+            font-size: 32px;
+        }
+
+        p {
+            color: #444;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .highlight {
+            color: purple;
+            font-weight: bold;
+        }
+
+        #course {
+            background-color: lightblue;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>Welcome to CSS Styling</h1>
+
+    <h2>About CSS</h2>
+
+    <p>
+        CSS stands for Cascading Style Sheets.
+        It is used to style and design HTML webpages.
+    </p>
+
+    <p class="highlight">
+        CSS makes webpages attractive and user-friendly.
+    </p>
+
+    <div id="course">
+        <h2>Web Development Course</h2>
+        <p>Learn HTML, CSS and JavaScript to create modern websites.</p>
+    </div>
+
+    <!-- Inline CSS -->
+    <p style="color: red; font-size: 20px; font-weight: bold;">
+        This paragraph is styled using Inline CSS.
+    </p>
+
+</body>
+</html>
+
